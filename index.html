@@ -1,0 +1,1758 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>AMOVET Clínica Veterinária | Links Oficiais</title>
+
+  <!-- SEO & Social Sharing -->
+  <meta name="description" content="AMOVET Clínica Veterinária - Mais de 7 anos cuidando da saúde do seu pet em Amontada - CE. WhatsApp, Serviços, Emergência 24h, Pix, Wi-Fi, Instagram e Localização.">
+  <meta property="og:title" content="AMOVET Clínica Veterinária">
+  <meta property="og:description" content="Cuidando da saúde do seu pet há mais de 7 anos. Fale no WhatsApp, conheça nossos serviços, avalie no Google, pague com Pix e conecte-se ao Wi-Fi!">
+  <meta property="og:image" content="logo.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#061822">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+
+  <!-- Google Fonts (Outfit + Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      /* Paleta extraída da logo AMOVET */
+      --bg-dark: #051620;
+      --bg-surface: #082332;
+      --card-bg: rgba(9, 34, 48, 0.78);
+      --card-border: rgba(143, 216, 47, 0.22);
+      --card-hover-border: rgba(143, 216, 47, 0.62);
+
+      --brand-lime: #8fd82f;
+      --brand-green: #52bd17;
+      --brand-teal: #004a6d;
+      --brand-teal-light: #0e6f9c;
+      --brand-gradient: linear-gradient(135deg, #a8eb4b 0%, #72cf24 52%, #3ca616 100%);
+      --brand-glow: rgba(143, 216, 47, 0.32);
+
+      --gold-star: #fbbc05;
+      --whatsapp-color: #25d366;
+      --pix-color: #32bcad;
+      --emergency-color: #ef4444;
+      --instagram-grad: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+      --maps-color: #38bdf8;
+
+      --text-main: #f4f8fa;
+      --text-muted: #9cb4c2;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(143, 216, 47, 0.16) 0%, transparent 48%),
+        radial-gradient(circle at 90% 35%, rgba(0, 114, 163, 0.22) 0%, transparent 46%),
+        radial-gradient(circle at 10% 85%, rgba(82, 189, 23, 0.11) 0%, transparent 48%);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 26px 16px 40px;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Animated ambient glow */
+    .bg-lights {
+      position: fixed;
+      top: -120px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 340px;
+      height: 340px;
+      background: radial-gradient(circle, rgba(143, 216, 47, 0.26) 0%, rgba(0, 74, 109, 0.18) 50%, transparent 72%);
+      filter: blur(52px);
+      z-index: 0;
+      pointer-events: none;
+      animation: pulseGlow 6s ease-in-out infinite alternate;
+    }
+
+    @keyframes pulseGlow {
+      0% { opacity: 0.45; transform: translateX(-50%) scale(0.92); }
+      100% { opacity: 0.85; transform: translateX(-50%) scale(1.14); }
+    }
+
+    .container {
+      width: 100%;
+      max-width: 440px;
+      margin: 0 auto;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Profile / Header */
+    .profile-section {
+      text-align: center;
+      margin-bottom: 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    .avatar-wrapper {
+      position: relative;
+      margin-bottom: 15px;
+    }
+
+    .avatar-ring {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      padding: 3.5px;
+      background: var(--brand-gradient);
+      box-shadow: 0 0 28px var(--brand-glow), 0 8px 24px rgba(0, 0, 0, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .avatar-img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      background-color: #8fd82f;
+      border: 3px solid var(--bg-dark);
+    }
+
+    .verified-badge {
+      position: absolute;
+      bottom: 3px;
+      right: 3px;
+      background: #0ea5e9;
+      color: #ffffff;
+      width: 27px;
+      height: 27px;
+      border-radius: 50%;
+      border: 3px solid var(--bg-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    .verified-badge svg {
+      width: 14px;
+      height: 14px;
+      fill: #ffffff;
+    }
+
+    .brand-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.75rem;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+      line-height: 1.1;
+      margin-bottom: 2px;
+      background: linear-gradient(135deg, #ffffff 10%, #a8eb4b 95%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .brand-subtitle {
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 2.2px;
+      text-transform: uppercase;
+      color: var(--brand-lime);
+      margin-bottom: 6px;
+    }
+
+    .brand-tagline {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    .stats-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .stats-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(143, 216, 47, 0.1);
+      border: 1px solid rgba(143, 216, 47, 0.28);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.77rem;
+      color: #d9f99d;
+      font-weight: 600;
+    }
+
+    .stats-pill.emergency {
+      background: rgba(239, 68, 68, 0.13);
+      border-color: rgba(239, 68, 68, 0.42);
+      color: #fca5a5;
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #ef4444;
+      box-shadow: 0 0 8px rgba(239, 68, 68, 0.9);
+      animation: dotPulse 1.6s infinite;
+    }
+
+    @keyframes dotPulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.35); opacity: 0.55; }
+    }
+
+    /* NFC Badge Notice */
+    .nfc-touch-tag {
+      width: 100%;
+      background: linear-gradient(90deg, rgba(143, 216, 47, 0.12), rgba(0, 74, 109, 0.18), rgba(143, 216, 47, 0.08));
+      border: 1px dashed rgba(143, 216, 47, 0.36);
+      border-radius: 12px;
+      padding: 10px 14px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: #d9f99d;
+      text-align: center;
+    }
+
+    .nfc-touch-tag svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+      flex-shrink: 0;
+      animation: waveNfc 2s infinite ease-in-out;
+    }
+
+    @keyframes waveNfc {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.14); }
+    }
+
+    /* Links List */
+    .links-list {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      margin-bottom: 18px;
+    }
+
+    .link-card {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 15px 17px;
+      background: var(--card-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      color: var(--text-main);
+      text-decoration: none;
+      transition: all 0.26s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.32);
+      cursor: pointer;
+      user-select: none;
+      text-align: left;
+      font-family: inherit;
+    }
+
+    .link-card:active {
+      transform: scale(0.975);
+    }
+
+    .link-card:hover {
+      border-color: var(--card-hover-border);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 26px rgba(0, 0, 0, 0.48), 0 0 18px rgba(143, 216, 47, 0.18);
+    }
+
+    .link-card-left {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.25s ease;
+    }
+
+    .link-card:hover .icon-box {
+      transform: scale(1.07) rotate(2deg);
+    }
+
+    .icon-box svg {
+      width: 25px;
+      height: 25px;
+    }
+
+    .link-texts {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .link-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.01rem;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.25;
+    }
+
+    .link-sub {
+      font-size: 0.79rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+      line-height: 1.3;
+    }
+
+    .arrow-icon {
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-left: 8px;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .link-card:hover .arrow-icon {
+      color: var(--brand-lime);
+      transform: translateX(4px);
+    }
+
+    /* 1. GOOGLE REVIEW (DESTAQUE MÁXIMO) */
+    .card-google {
+      background: linear-gradient(135deg, rgba(24, 34, 24, 0.94) 0%, rgba(10, 31, 43, 0.94) 100%);
+      border: 1.5px solid rgba(251, 188, 5, 0.56);
+      box-shadow: 0 4px 25px rgba(251, 188, 5, 0.16);
+      overflow: hidden;
+    }
+
+    .card-google::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top left, rgba(251, 188, 5, 0.13) 0%, transparent 55%);
+      pointer-events: none;
+    }
+
+    .card-google .icon-box {
+      background: rgba(251, 188, 5, 0.14);
+      border: 1px solid rgba(251, 188, 5, 0.4);
+    }
+
+    .star-rating {
+      display: flex;
+      gap: 2px;
+      margin-top: 3px;
+    }
+
+    .star-rating svg {
+      width: 14px;
+      height: 14px;
+      fill: var(--gold-star);
+    }
+
+    .badge-featured {
+      position: absolute;
+      top: 0;
+      right: 0;
+      background: linear-gradient(135deg, #ffd54f 0%, #f59e0b 100%);
+      color: #161616;
+      font-size: 0.64rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-bottom-left-radius: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* 2. WHATSAPP / CLÍNICA */
+    .card-whatsapp {
+      border-color: rgba(37, 211, 102, 0.4);
+    }
+
+    .card-whatsapp .icon-box {
+      background: rgba(37, 211, 102, 0.15);
+      border: 1px solid rgba(37, 211, 102, 0.38);
+      color: var(--whatsapp-color);
+    }
+
+    .badge-24h {
+      position: absolute;
+      top: 0;
+      right: 0;
+      background: linear-gradient(135deg, #ef4444 0%, #b91c1c 100%);
+      color: #ffffff;
+      font-size: 0.62rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-bottom-left-radius: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* 3. SERVIÇOS */
+    .card-services {
+      border-color: rgba(143, 216, 47, 0.36);
+      background: linear-gradient(135deg, rgba(16, 46, 36, 0.85) 0%, rgba(9, 34, 48, 0.9) 100%);
+    }
+
+    .card-services .icon-box {
+      background: rgba(143, 216, 47, 0.16);
+      border: 1px solid rgba(143, 216, 47, 0.42);
+      color: var(--brand-lime);
+    }
+
+    .badge-services {
+      position: absolute;
+      top: 0;
+      right: 0;
+      background: var(--brand-gradient);
+      color: #072013;
+      font-size: 0.62rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-bottom-left-radius: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* 4. INSTAGRAM */
+    .card-instagram .icon-box {
+      background: var(--instagram-grad);
+      color: #ffffff;
+      box-shadow: 0 2px 12px rgba(220, 39, 67, 0.28);
+    }
+
+    /* 5. PIX */
+    .card-pix {
+      border-color: rgba(50, 188, 173, 0.42);
+      background: linear-gradient(135deg, rgba(10, 40, 44, 0.88) 0%, rgba(9, 30, 42, 0.92) 100%);
+    }
+
+    .card-pix .icon-box {
+      background: rgba(50, 188, 173, 0.16);
+      border: 1px solid rgba(50, 188, 173, 0.42);
+      color: var(--pix-color);
+    }
+
+    /* 6. LOCALIZAÇÃO */
+    .card-maps .icon-box {
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.36);
+      color: var(--maps-color);
+    }
+
+    /* QUEM SOMOS (TEXTO CURTO INLINE) */
+    .about-box {
+      width: 100%;
+      background: rgba(8, 30, 43, 0.82);
+      border: 1px solid rgba(143, 216, 47, 0.2);
+      border-radius: 16px;
+      padding: 15px 17px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.28);
+    }
+
+    .about-header {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 7px;
+    }
+
+    .about-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: rgba(143, 216, 47, 0.14);
+      border: 1px solid rgba(143, 216, 47, 0.32);
+      color: var(--brand-lime);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .about-icon svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .about-header h3 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .about-text {
+      font-size: 0.83rem;
+      line-height: 1.5;
+      color: #c2d6e2;
+    }
+
+    .about-text strong {
+      color: #d9f99d;
+      font-weight: 700;
+    }
+
+    /* WI-FI CARD */
+    .wifi-box {
+      width: 100%;
+      background: rgba(8, 28, 40, 0.86);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 16px 17px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .wifi-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .wifi-title-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .wifi-icon-small {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: rgba(143, 216, 47, 0.13);
+      border: 1px solid rgba(143, 216, 47, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--brand-lime);
+      flex-shrink: 0;
+    }
+
+    .wifi-icon-small svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .wifi-labels h4 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .wifi-labels p {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .wifi-info-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(3, 14, 21, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 11px;
+      padding: 11px 12px;
+      gap: 10px;
+    }
+
+    .wifi-data {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      min-width: 0;
+    }
+
+    .wifi-data-row {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .wifi-data-row strong {
+      color: #ffffff;
+      font-family: monospace;
+      font-size: 0.87rem;
+      letter-spacing: 0.4px;
+    }
+
+    .btn-copy-wifi {
+      background: var(--brand-gradient);
+      color: #062111;
+      border: none;
+      padding: 9px 14px;
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 0.79rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.15s ease, background 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .btn-copy-wifi:active {
+      transform: scale(0.95);
+    }
+
+    .btn-copy-wifi svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    /* SHARE BUTTON */
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      color: #d7e6ef;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-bottom: 22px;
+      transition: all 0.2s ease;
+    }
+
+    .share-btn:hover {
+      border-color: var(--brand-lime);
+      color: #ffffff;
+      background: rgba(143, 216, 47, 0.1);
+    }
+
+    .share-btn:active {
+      transform: scale(0.96);
+    }
+
+    /* SHARED MODAL STYLES */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 10, 15, 0.84);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 9998;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.24s ease;
+    }
+
+    .modal-overlay.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 400px;
+      max-height: 88vh;
+      overflow-y: auto;
+      background: #08202e;
+      border: 1px solid rgba(143, 216, 47, 0.4);
+      border-radius: 22px;
+      padding: 22px 18px 20px;
+      box-shadow: 0 22px 54px rgba(0, 0, 0, 0.72), 0 0 28px rgba(143, 216, 47, 0.12);
+      text-align: center;
+      transform: translateY(18px) scale(0.96);
+      transition: transform 0.26s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+    }
+
+    .modal-overlay.open .modal-card {
+      transform: translateY(0) scale(1);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 13px;
+      right: 13px;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.06);
+      color: #ffffff;
+      font-size: 1.2rem;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.22rem;
+      font-weight: 800;
+      color: #d9f99d;
+      margin-bottom: 4px;
+      padding: 0 28px;
+    }
+
+    .modal-sub {
+      font-size: 0.81rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      line-height: 1.35;
+    }
+
+    /* CONTACT & INSTAGRAM OPTIONS */
+    .option-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .contact-option {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 14px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(37, 211, 102, 0.35);
+      border-radius: 14px;
+      text-decoration: none;
+      color: #ffffff;
+      transition: all 0.2s ease;
+    }
+
+    .contact-option:hover,
+    .contact-option:active {
+      background: rgba(37, 211, 102, 0.13);
+      border-color: #25d366;
+      transform: translateY(-1px);
+    }
+
+    .contact-option.ig-option {
+      border-color: rgba(220, 39, 67, 0.38);
+    }
+
+    .contact-option.ig-option:hover,
+    .contact-option.ig-option:active {
+      background: rgba(220, 39, 67, 0.12);
+      border-color: #e1306c;
+    }
+
+    .contact-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-align: left;
+      min-width: 0;
+    }
+
+    .contact-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(37, 211, 102, 0.16);
+      color: #4ade80;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 1.05rem;
+      flex-shrink: 0;
+    }
+
+    .ig-option .contact-avatar {
+      background: var(--instagram-grad);
+      color: #ffffff;
+    }
+
+    .contact-role {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--brand-lime);
+      margin-bottom: 1px;
+    }
+
+    .contact-role.vet-24h {
+      color: #fca5a5;
+    }
+
+    .contact-name {
+      display: block;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 0.99rem;
+      color: #ffffff;
+      line-height: 1.2;
+    }
+
+    .contact-phone {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* SERVICES GRID */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      text-align: left;
+      margin-bottom: 14px;
+    }
+
+    .service-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(4, 18, 27, 0.62);
+      border: 1px solid rgba(143, 216, 47, 0.18);
+      border-radius: 12px;
+      padding: 10px 10px;
+      font-size: 0.79rem;
+      font-weight: 600;
+      color: #eef6fa;
+      line-height: 1.25;
+    }
+
+    .service-item.full-width {
+      grid-column: 1 / -1;
+    }
+
+    .service-emoji {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: rgba(143, 216, 47, 0.12);
+      color: var(--brand-lime);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .service-emoji svg {
+      width: 15px;
+      height: 15px;
+    }
+
+    .service-item.is-emergency {
+      border-color: rgba(239, 68, 68, 0.42);
+      background: rgba(239, 68, 68, 0.1);
+    }
+
+    .service-item.is-emergency .service-emoji {
+      background: rgba(239, 68, 68, 0.18);
+      color: #fca5a5;
+    }
+
+    .services-note {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px dashed rgba(143, 216, 47, 0.28);
+      border-radius: 10px;
+      padding: 9px 11px;
+      margin-bottom: 12px;
+      line-height: 1.4;
+    }
+
+    /* PIX MODAL */
+    .pix-qr-frame {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 10px;
+      margin: 0 auto 13px;
+      max-width: 220px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.38);
+    }
+
+    .pix-qr-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+    }
+
+    .pix-details-box {
+      background: rgba(3, 14, 21, 0.58);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 11px 12px;
+      margin-bottom: 13px;
+      text-align: center;
+    }
+
+    .pix-key-label {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    .pix-key-value {
+      font-family: monospace;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: 0.4px;
+    }
+
+    .pix-meta {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+      font-size: 0.74rem;
+      color: #b7ccd8;
+      line-height: 1.45;
+    }
+
+    .pix-meta strong {
+      color: #ffffff;
+    }
+
+    .btn-primary-full {
+      width: 100%;
+      background: var(--brand-gradient);
+      color: #062111;
+      border: none;
+      padding: 12px 16px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      transition: transform 0.15s ease;
+    }
+
+    .btn-primary-full:active {
+      transform: scale(0.97);
+    }
+
+    .btn-secondary-full {
+      width: 100%;
+      background: rgba(50, 188, 173, 0.12);
+      border: 1px solid rgba(50, 188, 173, 0.38);
+      color: #99f6e4;
+      padding: 11px 14px;
+      border-radius: 11px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      transition: transform 0.15s ease;
+    }
+
+    .btn-secondary-full:active {
+      transform: scale(0.97);
+    }
+
+    .btn-whatsapp-full {
+      width: 100%;
+      background: linear-gradient(135deg, #25d366 0%, #16a34a 100%);
+      color: #ffffff;
+      border: none;
+      padding: 12px 16px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      transition: transform 0.15s ease;
+    }
+
+    .btn-whatsapp-full:active {
+      transform: scale(0.97);
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      margin-top: auto;
+      padding-top: 6px;
+    }
+
+    .footer-logo {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: 2px;
+      color: var(--brand-lime);
+      margin-bottom: 4px;
+    }
+
+    .footer-text {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* TOAST NOTIFICATION */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: #0b2a3b;
+      border: 1px solid var(--brand-lime);
+      color: #ffffff;
+      padding: 11px 18px;
+      border-radius: 999px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6), 0 0 16px rgba(143, 216, 47, 0.25);
+      font-size: 0.83rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 9999;
+      opacity: 0;
+      pointer-events: none;
+      max-width: calc(100vw - 32px);
+      text-align: center;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    .toast svg {
+      width: 17px;
+      height: 17px;
+      fill: var(--brand-lime);
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 360px) {
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+      .wifi-info-row {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .btn-copy-wifi {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Glow effect -->
+  <div class="bg-lights"></div>
+
+  <main class="container">
+
+    <!-- Profile / Header Section -->
+    <header class="profile-section">
+      <div class="avatar-wrapper">
+        <div class="avatar-ring">
+          <img src="logo.jpg" alt="Logo AMOVET Clínica Veterinária" class="avatar-img" onerror="this.src='https://placehold.co/240x240/8fd82f/004a6d?text=AMOVET'">
+        </div>
+        <div class="verified-badge" title="Perfil Verificado">
+          <svg viewBox="0 0 24 24">
+            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+          </svg>
+        </div>
+      </div>
+
+      <h1 class="brand-title">AMOVET</h1>
+      <p class="brand-subtitle">Clínica Veterinária</p>
+      <p class="brand-tagline">Cuidando da saúde do seu pet</p>
+
+      <div class="stats-row">
+        <span class="stats-pill">🐾 7+ Anos de Tradição</span>
+        <span class="stats-pill emergency"><span class="pulse-dot"></span> Emergência 24h</span>
+      </div>
+    </header>
+
+    <!-- Placa NFC / Balcão -->
+    <div class="nfc-touch-tag">
+      <svg viewBox="0 0 24 24">
+        <path d="M20 2H4c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-8 4c2.21 0 4 1.79 4 4 0 .88-.36 1.68-.93 2.25L13.66 13.66c-.39.39-.39 1.02 0 1.41.39.39 1.02.39 1.41 0l1.41-1.41C17.41 12.73 18 11.44 18 10c0-3.31-2.69-6-6-6s-6 2.69-6 6c0 1.44.59 2.73 1.52 3.66l1.41 1.41c.39.39 1.02.39 1.41 0 .39-.39.39-1.02 0-1.41L8.93 12.25C8.36 11.68 8 10.88 8 10c0-2.21 1.79-4 4-4z"/>
+      </svg>
+      <span>Aproxime o celular ou toque nos links abaixo:</span>
+    </div>
+
+    <!-- Links List -->
+    <section class="links-list" aria-label="Links Rápidos">
+
+      <!-- 1. AVALIAR NO GOOGLE (DESTAQUE MÁXIMO) -->
+      <a id="googleReviewLink" href="https://www.google.com/maps/search/?api=1&query=AMOVET+Cl%C3%ADnica+Veterin%C3%A1ria+Av.+General+Al%C3%ADpio+dos+Santos,+909+-+Centro,+Amontada+-+CE" target="_blank" rel="noopener noreferrer" class="link-card card-google">
+        <div class="badge-featured">Avalie Já</div>
+        <div class="link-card-left">
+          <div class="icon-box">
+            <svg viewBox="0 0 24 24">
+              <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+              <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+              <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
+              <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
+            </svg>
+          </div>
+          <div class="link-texts">
+            <span class="link-title">Avaliar no Google</span>
+            <div class="star-rating" aria-label="5 estrelas">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <span class="link-sub">Deixe 5 estrelas e apoie a nossa clínica!</span>
+          </div>
+        </div>
+        <div class="arrow-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </div>
+      </a>
+
+      <!-- 2. FALAR COM CLÍNICA VETERINÁRIA (WHATSAPP) -->
+      <button type="button" onclick="openModal('contactsModalOverlay')" class="link-card card-whatsapp">
+        <div class="badge-24h">24h</div>
+        <div class="link-card-left">
+          <div class="icon-box">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.196 8.196 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24zm4.52 11.55c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.24-.75-.67-1.26-1.49-1.4-1.74-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43-.14-.01-.31-.01-.48-.01-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.13.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.44.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.17-.48-.29z"/>
+            </svg>
+          </div>
+          <div class="link-texts">
+            <span class="link-title">Falar com a Clínica Veterinária</span>
+            <span class="link-sub">WhatsApp • Atendente Gustavo ou Dr. Cláudio Teles</span>
+          </div>
+        </div>
+        <div class="arrow-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </div>
+      </button>
+
+      <!-- 3. CONHEÇA NOSSOS SERVIÇOS -->
+      <button type="button" onclick="openModal('servicesModalOverlay')" class="link-card card-services">
+        <div class="badge-services">11 Serviços</div>
+        <div class="link-card-left">
+          <div class="icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/>
+              <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/>
+              <circle cx="20" cy="10" r="2"/>
+            </svg>
+          </div>
+          <div class="link-texts">
+            <span class="link-title">Conheça Nossos Serviços</span>
+            <span class="link-sub">Consultas, cirurgias, vacinas, ultrassom e mais</span>
+          </div>
+        </div>
+        <div class="arrow-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </div>
+      </button>
+
+      <!-- 4. INSTAGRAM (CLÍNICA + DR. CLÁUDIO) -->
+      <button type="button" id="instagramCardBtn" onclick="handleInstagramClick()" class="link-card card-instagram">
+        <div class="link-card-left">
+          <div class="icon-box">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+          </div>
+          <div class="link-texts">
+            <span class="link-title">Instagram</span>
+            <span class="link-sub" id="instagramCardSub">@amovetcli • Novidades e dicas pet</span>
+          </div>
+        </div>
+        <div class="arrow-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </div>
+      </button>
+
+      <!-- 5. PAGAMENTO VIA PIX -->
+      <button type="button" onclick="openModal('pixModalOverlay')" class="link-card card-pix">
+        <div class="link-card-left">
+          <div class="icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+              <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+              <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+              <path d="M14 14h3v3h-3z"></path>
+              <path d="M20 14v3h-3"></path>
+              <path d="M14 20h3"></path>
+              <path d="M20 20h1"></path>
+            </svg>
+          </div>
+          <div class="link-texts">
+            <span class="link-title">Pagar com Pix</span>
+            <span class="link-sub">Abrir QR Code, Chave Telefone e Copia e Cola</span>
+          </div>
+        </div>
+        <div class="arrow-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </div>
+      </button>
+
+      <!-- 6. COMO CHEGAR / LOCALIZAÇÃO -->
+      <a href="https://www.google.com/maps/search/?api=1&query=AMOVET+Cl%C3%ADnica+Veterin%C3%A1ria+Av.+General+Al%C3%ADpio+dos+Santos,+909+-+Centro,+Amontada+-+CE" target="_blank" rel="noopener noreferrer" class="link-card card-maps">
+        <div class="link-card-left">
+          <div class="icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </div>
+          <div class="link-texts">
+            <span class="link-title">Como Chegar</span>
+            <span class="link-sub">Av. General Alípio dos Santos, 909 • Centro, Amontada - CE</span>
+          </div>
+        </div>
+        <div class="arrow-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </div>
+      </a>
+
+    </section>
+
+    <!-- Quem Somos (texto bem curto) -->
+    <section class="about-box" aria-label="Quem Somos">
+      <div class="about-header">
+        <div class="about-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <circle cx="11" cy="4" r="2"/>
+            <circle cx="18" cy="8" r="2"/>
+            <circle cx="20" cy="16" r="2"/>
+            <path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/>
+          </svg>
+        </div>
+        <h3>Quem Somos</h3>
+      </div>
+      <p class="about-text">
+        Há mais de <strong>7 anos em Amontada</strong>, a <strong>AMOVET</strong> cuida da saúde e do bem-estar do seu pet com carinho, responsabilidade e atendimento de confiança, sob a direção do médico veterinário <strong>Dr. Cláudio Teles</strong>.
+      </p>
+    </section>
+
+    <!-- Wi-Fi Grátis Card -->
+    <section class="wifi-box" aria-label="Wi-Fi da Clínica">
+      <div class="wifi-header">
+        <div class="wifi-title-group">
+          <div class="wifi-icon-small">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+              <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+              <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+              <line x1="12" y1="20" x2="12.01" y2="20"></line>
+            </svg>
+          </div>
+          <div class="wifi-labels">
+            <h4>Wi-Fi Grátis da Clínica</h4>
+            <p>Conecte-se enquanto aguarda o atendimento</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="wifi-info-row">
+        <div class="wifi-data">
+          <div class="wifi-data-row">
+            <span>Rede:</span> <strong id="wifiSsid">AMOVET</strong>
+          </div>
+          <div class="wifi-data-row">
+            <span>Senha:</span> <strong id="wifiPass">@amovet101119</strong>
+          </div>
+        </div>
+
+        <button type="button" class="btn-copy-wifi" id="copyWifiBtn" onclick="copyWifiPassword()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+          <span id="wifiBtnText">Copiar</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Botão Compartilhar -->
+    <button type="button" class="share-btn" onclick="sharePage()">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="18" cy="5" r="3"></circle>
+        <circle cx="6" cy="12" r="3"></circle>
+        <circle cx="18" cy="19" r="3"></circle>
+        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+        <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+      </svg>
+      <span>Compartilhar cartão da AMOVET</span>
+    </button>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-logo">AMOVET</div>
+      <p class="footer-text">
+        AMOVET Clínica Veterinária • Todos os direitos reservados.<br>
+        Av. General Alípio dos Santos, 909 - Centro, Amontada - CE<br>
+        Agradecemos a sua visita e confiança!
+      </p>
+    </footer>
+
+  </main>
+
+  <!-- Modal: Falar com Clínica Veterinária -->
+  <div id="contactsModalOverlay" class="modal-overlay" onclick="closeModal('contactsModalOverlay', event)">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="contactsModalTitle">
+      <button type="button" class="modal-close" onclick="closeModal('contactsModalOverlay')" aria-label="Fechar">×</button>
+      <h3 id="contactsModalTitle" class="modal-title">Falar com a Clínica</h3>
+      <p class="modal-sub">Escolha com quem deseja conversar no WhatsApp</p>
+
+      <div class="option-list">
+        <a href="https://wa.me/558896971131" target="_blank" rel="noopener noreferrer" class="contact-option">
+          <div class="contact-info">
+            <div class="contact-avatar">G</div>
+            <div>
+              <span class="contact-role">Falar com Atendente</span>
+              <span class="contact-name">Gustavo</span>
+              <span class="contact-phone">(88) 9697-1131</span>
+            </div>
+          </div>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#25d366" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </a>
+
+        <a href="https://wa.me/5588981628858" target="_blank" rel="noopener noreferrer" class="contact-option">
+          <div class="contact-info">
+            <div class="contact-avatar">CT</div>
+            <div>
+              <span class="contact-role vet-24h">Médico Vet. Responsável • 24h</span>
+              <span class="contact-name">Dr. Cláudio Teles</span>
+              <span class="contact-phone">(88) 98162-8858</span>
+            </div>
+          </div>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#25d366" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Conheça Nossos Serviços -->
+  <div id="servicesModalOverlay" class="modal-overlay" onclick="closeModal('servicesModalOverlay', event)">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="servicesModalTitle">
+      <button type="button" class="modal-close" onclick="closeModal('servicesModalOverlay')" aria-label="Fechar">×</button>
+      <h3 id="servicesModalTitle" class="modal-title">Nossos Serviços</h3>
+      <p class="modal-sub">Cuidado completo para a saúde e bem-estar do seu pet</p>
+
+      <div class="services-grid">
+        <div class="service-item">
+          <span class="service-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg></span>
+          <span>Consultas</span>
+        </div>
+
+        <div class="service-item">
+          <span class="service-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></span>
+          <span>Cirurgias</span>
+        </div>
+
+        <div class="service-item is-emergency">
+          <span class="service-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+          <span>Emergência 24h</span>
+        </div>
+
+        <div class="service-item">
+          <span class="service-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 10v10h14V10"/></svg></span>
+          <span>Internamento</span>
+        </div>
+
+        <div class="service-item">
+          <span class="service-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 17h20v-4a3 3 0 0 0-3-3H5a3 3 0 0 0-3 3v4z"/><path d="M2 17v3M22 17v3"/></svg></span>
+          <span>Hospedagem</span>
+        </div>
+
+        <div class="service-item">
+          <span class="service-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+          <span>Microchipagem de identificação</span>
+        </div>
+
+        <div class="service-item">
+          <span class="service-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3c2.5 0 4 1.5 4 4 0 2-.5 4-1 7-.3 2-1 6-2 6s-1.2-3-1-5c.2-2-1-2-1 0s-.2 5-1 5-1.7-4-2-6c-.5-3-1-5-1-7 0-2.5 1.5-4 4-4z"/></svg></span>
+          <span>Limpeza dentária</span>
+        </div>
+
+        <div class="service-item">
+          <span class="service-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M7 10h2l1.5-3 2 6 1.5-3H17"/><path d="M8 20h8"/></svg></span>
+          <span>Ultrassonografia</span>
+        </div>
+
+        <div class="service-item">
+          <span class="service-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m18 2 4 4"/><path d="m17 7 3-3"/><path d="M19 9 8.7 19.3c-1 1-2.5 1-3.4 0l-.6-.6c-1-1-1-2.5 0-3.4L15 5"/><path d="m9 11 4 4"/><path d="m5 19-3 3"/></svg></span>
+          <span>Vacinas importadas</span>
+        </div>
+
+        <div class="service-item">
+          <span class="service-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg></span>
+          <span>Medicamentos em geral</span>
+        </div>
+
+        <div class="service-item full-width">
+          <span class="service-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></span>
+          <span>Atestado de viagem nacional e internacional</span>
+        </div>
+      </div>
+
+      <p class="services-note">
+        Para mais detalhes e agendamentos, entre em contato com a clínica veterinária.
+      </p>
+
+      <a href="https://wa.me/5588981628858?text=Ol%C3%A1!%20Gostaria%20de%20mais%20detalhes%20sobre%20os%20servi%C3%A7os%20da%20AMOVET." target="_blank" rel="noopener noreferrer" class="btn-whatsapp-full">
+        Tirar dúvidas no WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <!-- Modal: Instagram (Clínica + Dr. Cláudio) -->
+  <div id="instagramModalOverlay" class="modal-overlay" onclick="closeModal('instagramModalOverlay', event)">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="instagramModalTitle">
+      <button type="button" class="modal-close" onclick="closeModal('instagramModalOverlay')" aria-label="Fechar">×</button>
+      <h3 id="instagramModalTitle" class="modal-title">Nossos Instagrams</h3>
+      <p class="modal-sub">Acompanhe novidades, dicas de saúde pet e nosso dia a dia</p>
+
+      <div class="option-list">
+        <a id="clinicIgOption" href="https://www.instagram.com/amovetcli?dmpr=dXZvcmIxOHpqNTh0" target="_blank" rel="noopener noreferrer" class="contact-option ig-option">
+          <div class="contact-info">
+            <div class="contact-avatar">@</div>
+            <div>
+              <span class="contact-role" style="color: #fda4af;">Perfil da Clínica</span>
+              <span class="contact-name">AMOVET Clínica Veterinária</span>
+              <span class="contact-phone">@amovetcli</span>
+            </div>
+          </div>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </a>
+
+        <a id="doctorIgOption" href="#" target="_blank" rel="noopener noreferrer" class="contact-option ig-option" style="display: none;">
+          <div class="contact-info">
+            <div class="contact-avatar">Dr</div>
+            <div>
+              <span class="contact-role" style="color: #fda4af;">Médico Veterinário</span>
+              <span class="contact-name">Dr. Cláudio Teles</span>
+              <span class="contact-phone" id="doctorIgHandle">@</span>
+            </div>
+          </div>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Pagamento via Pix -->
+  <div id="pixModalOverlay" class="modal-overlay" onclick="closeModal('pixModalOverlay', event)">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="pixModalTitle">
+      <button type="button" class="modal-close" onclick="closeModal('pixModalOverlay')" aria-label="Fechar">×</button>
+      <h3 id="pixModalTitle" class="modal-title">Pagamento via Pix</h3>
+      <p class="modal-sub">Banco do Brasil • Aponte a câmera ou copie a chave abaixo</p>
+
+      <div class="pix-qr-frame">
+        <img src="pix.jpg" alt="QR Code Pix AMOVET - Cláudio Santos Teles Neto">
+      </div>
+
+      <div class="pix-details-box">
+        <span class="pix-key-label">Chave Pix (Telefone)</span>
+        <span class="pix-key-value">+55 88 99714-1020</span>
+
+        <div class="pix-meta">
+          <strong>CLAUDIO SANTOS TELES NETO</strong><br>
+          Conta Poupança • Banco do Brasil<br>
+          Ag. 4159-9 • Cp. 13110-5 • Var. 51
+        </div>
+      </div>
+
+      <button type="button" class="btn-primary-full" id="copyPixKeyBtn" onclick="copyPixKey()">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+        </svg>
+        <span id="pixKeyBtnText">Copiar Chave Pix</span>
+      </button>
+
+      <button type="button" class="btn-secondary-full" id="copyPixCodeBtn" onclick="copyPixCopiaECola()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+          <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+          <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+          <path d="M14 14h3v3h-3zM20 14v3h-3M14 20h3M20 20h1"></path>
+        </svg>
+        <span id="pixCodeBtnText">Copiar Pix Copia e Cola</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <svg viewBox="0 0 24 24">
+      <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+    </svg>
+    <span id="toastMsg">Copiado com sucesso!</span>
+  </div>
+
+  <script>
+    /* =====================================================================
+       CONFIGURAÇÃO RÁPIDA (edite aqui quando tiver os links que faltam)
+       ===================================================================== */
+    const CONFIG = {
+      // 1) Cole aqui o link direto de avaliação do Google da AMOVET
+      //    Ex: "https://search.google.com/local/writereview?placeid=SEU_PLACE_ID"
+      googleReviewUrl: "",
+
+      // 2) Instagram da clínica (já configurado)
+      clinicInstagramUrl: "https://www.instagram.com/amovetcli?dmpr=dXZvcmIxOHpqNTh0",
+
+      // 3) Cole aqui o @ e o link do Instagram pessoal do Dr. Cláudio Teles
+      //    Quando preencher os dois, o botão "Instagram" abre um menu com os dois perfis!
+      doctorInstagramHandle: "", // Ex: "@drclaudioteles"
+      doctorInstagramUrl: "",    // Ex: "https://www.instagram.com/drclaudioteles/"
+
+      // 4) Dados do Wi-Fi
+      wifiPassword: "@amovet101119",
+
+      // 5) Dados do Pix (extraídos do comprovante e do QR Code oficial)
+      pixKey: "+5588997141020",
+      pixCopiaECola: "00020101021126360014br.gov.bcb.pix0114+55889971410205204000053039865802BR5925CLAUDIO SANTOS TELES NETO6008AMONTADA62070503***6304570C"
+    };
+
+    // Aplica configurações iniciais automaticamente
+    (function initConfig() {
+      if (CONFIG.googleReviewUrl.trim()) {
+        document.getElementById('googleReviewLink').href = CONFIG.googleReviewUrl.trim();
+      }
+      if (CONFIG.doctorInstagramUrl.trim()) {
+        const docOption = document.getElementById('doctorIgOption');
+        docOption.href = CONFIG.doctorInstagramUrl.trim();
+        docOption.style.display = 'flex';
+        if (CONFIG.doctorInstagramHandle.trim()) {
+          document.getElementById('doctorIgHandle').textContent = CONFIG.doctorInstagramHandle.trim();
+          document.getElementById('instagramCardSub').textContent =
+            `@amovetcli e ${CONFIG.doctorInstagramHandle.trim()}`;
+        } else {
+          document.getElementById('instagramCardSub').textContent = "Perfil da clínica e do Dr. Cláudio Teles";
+        }
+      }
+    })();
+
+    function handleInstagramClick() {
+      if (CONFIG.doctorInstagramUrl.trim()) {
+        openModal('instagramModalOverlay');
+      } else {
+        window.open(CONFIG.clinicInstagramUrl, '_blank', 'noopener,noreferrer');
+      }
+    }
+
+    // Utilitário de cópia compatível com celulares antigos e novos
+    function copyTextFallback(text, onSuccess) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(onSuccess).catch(() => {
+          legacyCopy(text);
+          onSuccess();
+        });
+      } else {
+        legacyCopy(text);
+        onSuccess();
+      }
+    }
+
+    function legacyCopy(text) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.setAttribute('readonly', '');
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      document.execCommand('copy');
+      document.body.removeChild(textarea);
+    }
+
+    // Controle de modais
+    function openModal(overlayId) {
+      document.getElementById(overlayId).classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal(overlayId, event) {
+      if (event && event.target !== event.currentTarget) return;
+      document.getElementById(overlayId).classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    function closeAllModals() {
+      document.querySelectorAll('.modal-overlay.open').forEach((el) => el.classList.remove('open'));
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeAllModals();
+    });
+
+    // Feedback visual temporário em botões de copiar
+    function flashButton(btnId, textId, tempLabel, originalLabel) {
+      const btn = document.getElementById(btnId);
+      const label = document.getElementById(textId);
+      label.textContent = tempLabel;
+      btn.style.background = '#25d366';
+      btn.style.color = '#ffffff';
+      btn.style.borderColor = '#25d366';
+
+      if (navigator.vibrate) navigator.vibrate(45);
+
+      setTimeout(() => {
+        label.textContent = originalLabel;
+        btn.style.background = '';
+        btn.style.color = '';
+        btn.style.borderColor = '';
+      }, 2400);
+    }
+
+    function copyWifiPassword() {
+      copyTextFallback(CONFIG.wifiPassword, () => {
+        showToast('Senha do Wi-Fi copiada: ' + CONFIG.wifiPassword);
+        flashButton('copyWifiBtn', 'wifiBtnText', 'Copiado!', 'Copiar');
+      });
+    }
+
+    function copyPixKey() {
+      copyTextFallback(CONFIG.pixKey, () => {
+        showToast('Chave Pix (telefone) copiada!');
+        flashButton('copyPixKeyBtn', 'pixKeyBtnText', 'Chave Copiada!', 'Copiar Chave Pix');
+      });
+    }
+
+    function copyPixCopiaECola() {
+      copyTextFallback(CONFIG.pixCopiaECola, () => {
+        showToast('Código Pix Copia e Cola copiado!');
+        flashButton('copyPixCodeBtn', 'pixCodeBtnText', 'Código Copiado!', 'Copiar Pix Copia e Cola');
+      });
+    }
+
+    function sharePage() {
+      const shareData = {
+        title: 'AMOVET Clínica Veterinária',
+        text: 'Confira os contatos, serviços, Pix e localização da AMOVET Clínica Veterinária em Amontada - CE:',
+        url: window.location.href
+      };
+      if (navigator.share) {
+        navigator.share(shareData).catch(() => {});
+      } else {
+        copyTextFallback(window.location.href, () => {
+          showToast('Link do cartão copiado!');
+        });
+      }
+    }
+
+    let toastTimer;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toastMsg');
+      toastMsg.textContent = message;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove('show');
+      }, 2800);
+    }
+  </script>
+</body>
+</html>
